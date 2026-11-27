@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>小步发布：把产品拆成两周 · 林知远</title>
+    <meta
+      name="description"
+      content="关于节奏：为什么我更喜欢先上线一个「不完整但真实」的版本。"
+    />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <script>
+      document.documentElement.classList.replace("no-js", "js");
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.setAttribute(
+            "data-theme",
+            saved || (prefersDark ? "dark" : "light")
+          );
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要内容</a>
+    <div class="article-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="../index.html" aria-label="林知远，回到首页">
+          <span class="brand-name">林知远</span>
+          <span class="brand-role">Product Designer</span>
+        </a>
+        <nav class="nav" id="site-nav" aria-label="主导航">
+          <a href="../index.html#about">关于</a>
+          <a href="../index.html#work">作品</a>
+          <a href="../index.html#writing">文章</a>
+          <a href="../index.html#contact">联系</a>
+          <button class="theme-toggle" type="button" aria-label="切换深浅色主题">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" />
+              <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11Z" />
+            </svg>
+          </button>
+        </nav>
+        <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <article>
+        <header class="article-head shell">
+          <div class="inner">
+            <a class="back" href="../index.html#writing">← 全部文章</a>
+            <div class="article-kicker">
+              <span>2026 · 08 · 02</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span>约 5 分钟</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span>工作方式</span>
+            </div>
+            <h1 class="article-title">小步发布：把产品拆成两周</h1>
+            <p class="article-lede">
+              关于节奏：为什么我更喜欢先上线一个「不完整但真实」的版本。
+            </p>
+          </div>
+        </header>
+
+        <div class="article-body shell">
+          <p>
+            我参与过的项目里，延期最久的那一个，恰恰是需求最「完整」的那一个。它有一份 60 页的文档，一套漂亮的交互稿，和一条排到半年后的上线时间。
+          </p>
+          <p>
+            半年里，市场变了两次，老板换了想法，团队走了三个人。上线那天，我们交付的东西和最初的文档几乎一模一样，只是已经不太需要了。
+          </p>
+
+          <h2>把「完整」换成「可验证」</h2>
+          <p>
+            之后我开始强迫自己换一个问题：这周我们能验证什么？而不是，这版还差什么。
+          </p>
+          <p>
+            验证不一定要靠代码。一段用表格串起来的流程、一个只有三个页面的原型、十次真实的用户对话，都比第六版交互稿更有信息量。
+          </p>
+          <blockquote>
+            未经验证的完整，只是把风险推迟到了上线之后。
+          </blockquote>
+
+          <h2>两周一个切片</h2>
+          <p>
+            我习惯把产品切成能在两周内走通的最小闭环：一个真实用户，从进入到完成一件小事，全程可用。哪怕它只有一个入口、一种情况、手动处理所有例外。
+          </p>
+          <ul>
+            <li>第一周只做流程，不做细节，允许界面粗糙。</li>
+            <li>第二周补上真实数据和边界情况，找三五个人试用。</li>
+            <li>结束后写半页复盘：哪些假设被推翻，下一步砍什么。</li>
+          </ul>
+          <p>
+            这种节奏最直接的好处是，错误变得便宜。两周的投入换来的认知，比一个季度的推演更可靠。
+          </p>
+
+          <h2>不完整，但要诚实</h2>
+          <p>
+            小步发布最大的风险不是功能少，而是让用户觉得被糊弄。所以我会明确告诉使用者：这一版能做什么，还缺什么，什么时候补上。粗糙可以被原谅，含糊不行。
+          </p>
+          <p>
+            做了几年之后我越来越确信：产品的质量不在于一次交付了多少，而在于你有没有持续把它改对的能力。
+          </p>
+        </div>
+
+        <footer class="article-foot shell">
+          <a class="back" href="../index.html#writing">← 返回全部文章</a>
+          <p class="copy">© <span data-year>2026</span> 林知远 · 转载请注明出处</p>
+        </footer>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <span>© <span data-year>2026</span> 林知远 · 杭州</span>
+        <span>手写 HTML &amp; CSS，无框架</span>
+        <a href="../index.html">回到首页 ↑</a>
+      </div>
+    </footer>
+
+    <script src="../assets/js/site.js" defer></script>
+  </body>
+</html>

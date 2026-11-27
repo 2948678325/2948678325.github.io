@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>把复杂留给自己 · 林知远</title>
+    <meta
+      name="description"
+      content="做减法是设计里最难的部分：用户感知到的简单，来自系统内部的复杂被处理干净。"
+    />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <script>
+      document.documentElement.classList.replace("no-js", "js");
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.setAttribute(
+            "data-theme",
+            saved || (prefersDark ? "dark" : "light")
+          );
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要内容</a>
+    <div class="article-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="../index.html" aria-label="林知远，回到首页">
+          <span class="brand-name">林知远</span>
+          <span class="brand-role">Product Designer</span>
+        </a>
+        <nav class="nav" id="site-nav" aria-label="主导航">
+          <a href="../index.html#about">关于</a>
+          <a href="../index.html#work">作品</a>
+          <a href="../index.html#writing">文章</a>
+          <a href="../index.html#contact">联系</a>
+          <button class="theme-toggle" type="button" aria-label="切换深浅色主题">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" />
+              <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11Z" />
+            </svg>
+          </button>
+        </nav>
+        <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <article>
+        <header class="article-head shell">
+          <div class="inner">
+            <a class="back" href="../index.html#writing">← 全部文章</a>
+            <div class="article-kicker">
+              <span>2026 · 10 · 18</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span>约 6 分钟</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span>设计方法</span>
+            </div>
+            <h1 class="article-title">把复杂留给自己</h1>
+            <p class="article-lede">
+              做减法是设计里最难的部分，也是最容易被误解的部分。
+            </p>
+          </div>
+        </header>
+
+        <div class="article-body shell">
+          <p>
+            几乎每个项目开始的时候，需求文档里都会出现「简单一点」这四个字。但真到评审会上，大家对「简单」的理解往往完全不同：产品经理说的是流程短，设计师说的是界面干净，工程师说的是别加新状态。
+          </p>
+          <p>
+            后来我渐渐发现，这些说法都没错，只是都只说了一半。简单不是某一层的结果，而是整个系统的输出。
+          </p>
+
+          <h2>简单不是少，而是有秩序</h2>
+          <p>
+            刚工作时，我习惯用「删」来做减法：按钮太多就藏进菜单，字段太多就折叠起来。界面确实清爽了，但用户花了更多时间找东西，客服工单反而变多。
+          </p>
+          <p>
+            问题在于我把复杂度挪了位置，没有把它消化掉。一个字段留在界面上，用户看得见但要理解；藏进二级面板，用户要多点一次才能理解。两种都不算简单。
+          </p>
+          <blockquote>
+            用户能感知到的简单，来自系统内部已经把复杂处理干净。
+          </blockquote>
+          <p>
+            比如地址输入。界面上只有一行，背后需要处理省市区联动、邮编反查、粘贴识别、海外地址切换。用户不用知道这些，这正是设计该做的事。
+          </p>
+
+          <h2>减法的前提是分类</h2>
+          <p>
+            在动手删之前，我会先把界面上的每一块信息写到便签上，按两个维度排一遍：用户在多大概率下会用到，以及不用会付出什么代价。
+          </p>
+          <ul>
+            <li>高频、代价高：放在主路径上，别藏。</li>
+            <li>低频、代价高：保留入口，但在需要的那一刻出现。</li>
+            <li>高频、代价低：可以收起来，但要能被快速唤起。</li>
+            <li>低频、代价低：直接删，或者交给系统默认值。</li>
+          </ul>
+          <p>
+            这张表并不精确，但它能挡掉很多「我觉得这个也要留着」的讨论。判断有依据，争论就从审美变成了取舍。
+          </p>
+
+          <h2>允许一点点不顺手</h2>
+          <p>
+            还有一种复杂必须要留：那些让用户想清楚自己在做什么的摩擦。删除账号前的二次确认，转账前的金额复述，导出数据时选择范围，这些都不是障碍，而是安全感的来源。
+          </p>
+          <p>
+            所以我现在的标准是：把理解成本留给自己，把操作成本留给该留的地方。其余的，都该被处理掉。
+          </p>
+        </div>
+
+        <footer class="article-foot shell">
+          <a class="back" href="../index.html#writing">← 返回全部文章</a>
+          <p class="copy">© <span data-year>2026</span> 林知远 · 转载请注明出处</p>
+        </footer>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <span>© <span data-year>2026</span> 林知远 · 杭州</span>
+        <span>手写 HTML &amp; CSS，无框架</span>
+        <a href="../index.html">回到首页 ↑</a>
+      </div>
+    </footer>
+
+    <script src="../assets/js/site.js" defer></script>
+  </body>
+</html>
